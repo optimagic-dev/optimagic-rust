@@ -23,7 +23,7 @@ authors = ["Janos Gabler <janos.gabler@gmail.com>"]
 
 [workspace.dependencies]
 optimagic-rust = { path = "crates/optimagic-rust" }
-approx = "0.5"
+approx = "0.7"
 ndarray = "0.17"
 numpy = "0.30"
 # abi3-py312: build against the stable ABI of Python 3.12, so one wheel per platform
